@@ -1,6 +1,6 @@
 # Creating New Account
 
-### TO create a new account, sign out of an account to go back to the login page. At the bottom of the page, click the "if you do not have an account, click here" text.
+### To create a new account, sign out of an account to go back to the login page. At the bottom of the page, click the "if you do not have an account, click here" text.
 
 ![login](https://user-images.githubusercontent.com/24422300/73599770-3e4bb480-4515-11ea-98cc-e4ed37ea3d3c.png)
 
