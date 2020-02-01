@@ -1,6 +1,6 @@
 # How to add logs
 
-#To add a log, click the 'Create Log' button on the bottom of the main app screen. 
+# To add a log, click the 'Create Log' button on the bottom of the main app screen. 
 ![MainPage_Saved Logs](https://user-images.githubusercontent.com/24422300/73599604-2bd07b80-4513-11ea-8b0d-f05b1ba9adc5.png)
 
 # Then Click the "Create New Dive Log" Button.
