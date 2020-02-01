@@ -1,6 +1,6 @@
 # Editing Logs
 
-### Simply clicking on the form on the "USer" screen will allow the user to edit their information on that form.
+### Simply clicking on the form on the "User" screen will allow the user to edit their information on that form.
 
 ![formpage](https://user-images.githubusercontent.com/24422300/73599604-2bd07b80-4513-11ea-8b0d-f05b1ba9adc5.png)
 
